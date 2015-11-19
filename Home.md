@@ -1,7 +1,7 @@
 droid Remote for Powerpoint
 ===========================
 
-"droid Remote for Powerpoint" is a free, open source remote control 
+*droid Remote for Powerpoint* is a free, open source remote control 
 for Powerpoint via Bluetooth.
 
 You need on your Android Phone the droidRemotePPT App. 
