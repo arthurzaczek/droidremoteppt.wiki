@@ -3,6 +3,15 @@
 ## Upcoming
   * Bugfixes
 
+## 1.5.1
+(14.06.2014)
+  * Many change from contributions
+  * Portrait layout, manual rotate
+  * Black screen
+  * Jump to feature
+  * Display notes
+  * Main screen: refresh devices
+
 ## 1.2
 (16.11.2013)
   * About screen
